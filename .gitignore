@@ -1,0 +1,21 @@
+# Java / Spring Boot
+backend/target/
+backend/.idea/
+backend/.project
+backend/.classpath
+backend/.settings/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+
+# Env files (important!)
+.env
+backend/.env
+frontend/.env
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
